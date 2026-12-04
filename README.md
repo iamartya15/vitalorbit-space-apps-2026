@@ -1,5 +1,6 @@
 # VitalOrbit · Astronaut Health Command Dashboard
 
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 **Team VitalOrbit India · NASA Space Apps Challenge 2026 (Universal Event)**
 Challenge: **Create Health Monitoring Software for Astronauts on Space Missions**
 
@@ -119,3 +120,14 @@ Built during the NASA Space Apps Challenge 2026 event window, 14–15 November 2
 ## Licence
 
 Code: MIT. Chart.js in `vendor/` is under its own MIT licence (see `vendor/CHARTJS-LICENSE.md`).
+
+## Author
+
+**Amartya Kushwaha** — final-year B.Tech CSE (AI & ML), R.R. Institute of Modern Technology, Lucknow.
+
+- GitHub: [@iamartya15](https://github.com/iamartya15)
+- LinkedIn: [Amartya Kushwaha](https://www.linkedin.com/in/amartya-kushwaha-70204832b)
+
+## License
+
+See [LICENSE](LICENSE) for the license terms.
